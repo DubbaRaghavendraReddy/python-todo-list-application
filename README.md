@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python To-Do List Application
 
 A simple CRUD task manager built using **Python (Flask), HTML, CSS and JavaScript**. Tasks are saved locally in a JSON file.
@@ -40,3 +41,6 @@ python app.py
 
 ## Notes
 This is a learning project intended for local use. `debug=True` is for development only; disable it before public deployment. The JSON file is suitable for a small demo, not concurrent production use.
+=======
+# python-todo-list-application
+>>>>>>> 3ed2d501d6c29fd29cc1b4a214dc2d96a1e3cef5
